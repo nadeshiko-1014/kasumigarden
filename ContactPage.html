@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- ローディング画面 -->
+   <div id="loading">
+    <p>Loading...</p>
+    <div id="loading-screen"></div>
+   </div>
+  <!-- ヘッダー -->
+  <header>
+    <div>
+      <a href="index.html" class="logo">
+        <img src="img/logo.jpg" alt="ロゴ">
+      </a>
+      <h4>カスミ植物園</h4>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="AboutPage.html">園紹介</a></li>
+        <li><a href="AccessPage.html">アクセス</a></li>
+        <li><a href="ContactPage.html">お問合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- メイン -->
+   <main class="contact">
+    <div class="heading-group">
+     <h2>Contact</h2>
+     <span>お問合わせ</span>
+    </div>
+    <div class="tel">
+      <p class="label1">お電話でのお問合わせ</p>
+      <a href="tel:0112345678" class="number">
+        01-1234-5678
+      </a>
+    </div>
+    <div class="form">
+      <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+        <input type="hidden" name="accessKey" value="sf_5dfb6e715b0e3b7e2a67f2ee">
+        <input type="hidden" name="redirectTo" value="https://nadeshiko-1014.github.io/FinalProject/ContactPage/">
+        <div class="form-item">
+          <label>お名前</label>
+          <input type="text" name="name">
+        </div>
+        <div class="form-item">
+          <label>メールアドレス</label>
+          <input type="email" name="email">
+        </div>
+        <div class="form-item">
+          <label>お問合わせの内容</label>
+          <textarea rows="7" name="message"></textarea>
+        </div>
+        <div class="form-item">
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+    </div>
+   </main>
+  <!-- フッター -->
+   <footer class="footers">
+    <a href="index.html" class="logo">
+      <img src="img/logo.jpg" alt="ロゴ">
+    </a>
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">ホーム</a>
+        </li>
+        <li>
+          <a href="AboutPage.html">園紹介</a>
+        </li>
+        <li>
+          <a href="AccessPage.html">アクセス</a>
+        </li>
+        <li>
+          <a href="ContactPage.html">お問合わせ</a>
+        </li>
+      </ul>
+    </nav>
+    <p class="copyright">&copy; 2026 Kasumi Garden</p>
+   </footer>
+</body>
+</html>
